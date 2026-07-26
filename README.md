@@ -50,17 +50,11 @@ ros2 launch drone_sim scene.launch.py
 This starts the turret world, spawns the drone, F-16, helicopter, and 4 birds, and
 runs the YOLO detector.
 
-## Launch — step by step
+## Launch — turret only
 
 ```bash
-# 1) turret world + camera
+# 1) turret world 
 ros2 launch ciws_turret view.launch.py
-
-# 2) drone target + detector
-ros2 launch drone_sim drone.launch.py imgsz:=320
-
-# 3) birds
-ros2 launch drone_sim birds.launch.py
 ```
 
 ## Control & view
