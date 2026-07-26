@@ -22,6 +22,7 @@ birds — flying through the sky.
 ![heli](heli.png)
 
 ### F16
+![f16](F16.png)
 
 > To add the GIFs: put your recordings in a `docs/` folder as
 > `turret_control.gif` and `detection.gif`, then commit them.
