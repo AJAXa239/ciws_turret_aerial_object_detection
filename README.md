@@ -15,6 +15,9 @@ birds — flying through the sky.
 <!-- Replace with your GIF: detection boxes on the bird and the jet -->
 ![Aerial detection](assets/ezgif-2d3dfca30bf7104a.gif)
 
+### Drone
+![drone](assets/drone.png)
+
 > To add the GIFs: put your recordings in a `docs/` folder as
 > `turret_control.gif` and `detection.gif`, then commit them.
 
