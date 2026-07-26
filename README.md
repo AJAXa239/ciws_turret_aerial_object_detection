@@ -13,7 +13,7 @@ birds — flying through the sky.
 
 ### Detecting a bird and the F-16
 <!-- Replace with your GIF: detection boxes on the bird and the jet -->
-![Aerial detection](docs/detection.gif)
+![Aerial detection](assets/ezgif-2d3dfca30bf7104a.gif)
 
 > To add the GIFs: put your recordings in a `docs/` folder as
 > `turret_control.gif` and `detection.gif`, then commit them.
