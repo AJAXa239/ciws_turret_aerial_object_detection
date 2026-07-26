@@ -18,6 +18,11 @@ birds — flying through the sky.
 ### Drone
 ![drone](assets/drone.png)
 
+### Helicopter
+![heli](heli.png)
+
+### F16
+
 > To add the GIFs: put your recordings in a `docs/` folder as
 > `turret_control.gif` and `detection.gif`, then commit them.
 
