@@ -1,3 +1,7 @@
+![ROS2](https://img.shields.io/badge/ROS2-Jazzy-green)
+![Issues](https://img.shields.io/github/issues/AJAXa239/ciws_turret_aerial_object_detection)
+![Last Commit](https://img.shields.io/github/last-commit/AJAXa239/ciws_turret_aerial_object_detection)
+![Stars](https://img.shields.io/github/stars/AJAXa239/ciws_turret_aerial_object_detection)
 # ciws_turret_aerial_object_detection
 
 A simulated **Centurion C-RAM / CIWS-style anti-air turret** built in **ROS 2 Jazzy**
