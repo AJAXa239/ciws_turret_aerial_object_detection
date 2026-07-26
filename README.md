@@ -1,0 +1,77 @@
+# ciws_turret_aerial_object_detection
+
+A simulated **Centurion C-RAM / CIWS-style anti-air turret** built in **ROS 2 Jazzy**
+and **Gazebo Harmonic**. A 360° pan + elevation turret with an onboard camera runs a
+YOLO detector to spot and track aerial targets — a drone, an F-16, a helicopter, and
+birds — flying through the sky.
+
+## Demo
+
+### Controlling the turret
+<!-- Replace with your GIF: turret panning/elevating via the slider -->
+![Turret control](docs/turret_control.gif)
+
+### Detecting a bird and the F-16
+<!-- Replace with your GIF: detection boxes on the bird and the jet -->
+![Aerial detection](docs/detection.gif)
+
+> To add the GIFs: put your recordings in a `docs/` folder as
+> `turret_control.gif` and `detection.gif`, then commit them.
+
+## Packages
+
+| Package | Type | What it is |
+|---|---|---|
+| `ciws_turret` | ament_cmake | The robot: URDF/xacro, meshes, world, ros2_control (pan + elevation), camera, RViz, teleop slider |
+| `drone_sim` | ament_python | The environment: flying targets (drone/plane/heli/birds), motion nodes, YOLO detector, tracker, camera zoom |
+
+## Build
+
+```bash
+cd ~/ros2_ws && colcon build --packages-select ciws_turret drone_sim
+source install/setup.bash
+```
+
+## Launch — everything in one command
+
+```bash
+ros2 launch drone_sim scene.launch.py
+```
+
+This starts the turret world, spawns the drone, F-16, helicopter, and 4 birds, and
+runs the YOLO detector.
+
+## Launch — step by step
+
+```bash
+# 1) turret world + camera
+ros2 launch ciws_turret view.launch.py
+
+# 2) drone target + detector
+ros2 launch drone_sim drone.launch.py imgsz:=320
+
+# 3) birds
+ros2 launch drone_sim birds.launch.py
+```
+
+## Control & view
+
+```bash
+# pan + elevation sliders
+ros2 run ciws_turret spin_slider.py
+
+# camera feed with detection boxes (pick /turret_camera/image_annotated)
+ros2 run rqt_image_view rqt_image_view
+
+# live digital zoom
+ros2 run drone_sim camera_zoom
+```
+
+Enable automatic tracking with `track:=true`.
+
+## Topics
+
+- `/turret_camera/image_raw` — raw camera
+- `/turret_camera/image_annotated` — camera with detection boxes
+- `/drone_detections` — `vision_msgs/Detection2DArray`
+- `/turret_controller/commands` — `[pan, tilt]` in radians
