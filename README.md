@@ -9,7 +9,7 @@ birds — flying through the sky.
 
 ### Controlling the turret
 <!-- Replace with your GIF: turret panning/elevating via the slider -->
-![Turret control](docs/turret_control.gif)
+![Turret control](assets/ezgif-1d553b8482a3b5cc.gif)
 
 ### Detecting a bird and the F-16
 <!-- Replace with your GIF: detection boxes on the bird and the jet -->
