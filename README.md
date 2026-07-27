@@ -79,3 +79,14 @@ Enable automatic tracking with `track:=true`.
 - `/turret_camera/image_annotated` — camera with detection boxes
 - `/drone_detections` — `vision_msgs/Detection2DArray`
 - `/turret_controller/commands` — `[pan, tilt]` in radians
+
+# Disclaimer
+
+The YOLO model used here was trained for **real-time aerial object detection on real
+imagery**. Inside this Gazebo simulation, the targets are untextured, flat-shaded
+renders that differ significantly from real-world footage, so the detector may show
+**reduced accuracy or occasional misclassification** (for example, labeling the sim
+drone as "airplane"). This is an expected **sim-to-real gap**, not a fault in the
+pipeline — the same model performs reliably on real aerial footage. Accuracy in
+simulation can be improved by texturing the models, adjusting lighting, or fine-tuning
+the model on rendered frames.
